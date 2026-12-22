@@ -1,1 +1,1 @@
-# LanguageTranslatorGemini
+# LyricsTranslatorGemini
